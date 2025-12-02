@@ -1,0 +1,21 @@
+{
+  "name": "spark-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Spark.js demo application with Vue 3",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "vue": "^3.4.21",
+    "@sparkjsdev/spark": "^0.1.10",
+    "three": "^0.178.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.4",
+    "vite": "^5.1.6"
+  }
+}
+
