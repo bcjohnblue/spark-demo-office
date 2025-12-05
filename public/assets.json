@@ -1,0 +1,23 @@
+{
+  "primerib-tamos.spz": {
+    "url": "https://sparkjs.dev/assets/splats/primerib-tamos.spz",
+    "directory": "splats"
+  },
+  "valley.spz": {
+    "url": "https://sparkjs.dev/assets/splats/valley.spz",
+    "directory": "splats"
+  },
+  "burger-from-amboy.spz": {
+    "url": "https://sparkjs.dev/assets/splats/burger-from-amboy.spz",
+    "directory": "splats"
+  },
+  "sutro.zip": {
+    "url": "https://sparkjs.dev/assets/splats/sutro.zip",
+    "directory": "splats"
+  },
+  "butterfly.spz": {
+    "url": "https://sparkjs.dev/assets/splats/butterfly.spz",
+    "directory": "splats"
+  }
+}
+

@@ -9,13 +9,14 @@
     "preview": "vite preview"
   },
   "dependencies": {
-    "vue": "^3.4.21",
     "@sparkjsdev/spark": "^0.1.10",
-    "three": "^0.178.0"
+    "lil-gui": "^0.21.0",
+    "three": "^0.178.0",
+    "vue": "^3.4.21",
+    "vue-router": "^4.3.0"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.0.4",
     "vite": "^5.1.6"
   }
 }
-
